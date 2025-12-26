@@ -4,11 +4,13 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:Mapy_Projekt"
-    Title="Mapy_Projekt">
-
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
-
+    Title="Mapy_Projekt"
+    FlyoutBehavior="Flyout">
+    <!-- Boczne menu nawigacyjne -->
+    <FlyoutItem Title="Mapa" Route="Mapa">
+        <ShellContent ContentTemplate="{DataTemplate local:Mapa}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Instrukcja" Route="Instrukcja">
+        <ShellContent ContentTemplate="{DataTemplate local:Instrukcja}" />
+    </FlyoutItem>
 </Shell>

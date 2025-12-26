@@ -1,0 +1,6 @@
+12-26-Karol
+1. Usunąłem MainPage.xaml.cs i MainPage.xaml
+2. Dodałem Pliki Instrukcja.xaml, Instrukcja.xaml.cs, Mapa.xaml i Mapa.xaml.cs
+3. Dodałem w AppShell.xaml Flyout w kodzie który odpowiada za rozwijane menu nawigacyjne (3 kreski ustawione poziome jedno na drugim)
+4. Zaczalem robic poradnik z tego linku: https://www.google.com/search?client=opera-gx&q=.net+maui+maps&sourceid=opera&ie=UTF-8&oe=UTF-8#fpstate=ive&vld=cid:796c30a9,vid:mq4GfTUQavw,st:0
+###Google udostepnia swoja mape do aplikacji ale pobiera za to oplate miesieczna (jesli wiecej niz 10 000 razy klikniesz na te mape to bedzie naliczona oplata, ponizej tego progu udostepnianie mapy jest darmowe)
