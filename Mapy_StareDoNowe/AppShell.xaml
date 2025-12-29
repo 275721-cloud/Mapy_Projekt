@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Mapy_StareDoNowe.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Mapy_StareDoNowe"
+    Shell.FlyoutBehavior="Disabled"
+    Title="Mapy_StareDoNowe">
+
+    <ShellContent
+        Title=""
+        ContentTemplate="{DataTemplate local:Mapa}"
+        Route="Mapa" />
+
+</Shell>
